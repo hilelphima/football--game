@@ -1,0 +1,10 @@
+{
+  "name": "כדורגל אמיתי",
+  "short_name": "כדורגל אמיתי",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071b16",
+  "theme_color": "#071b16",
+  "lang": "he",
+  "icons": []
+}
